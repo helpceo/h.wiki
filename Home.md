@@ -1,1 +1,1 @@
-Welcome to the h wiki!
+# 这只是刚刚开始!不是终点,也不是起点!
