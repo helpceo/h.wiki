@@ -29,3 +29,7 @@ import * as example from "./example.js"
 3.当用export name 时，就用import { name }导入（记得带上大括号）
 
 ```
+## 3.巧用typeof()
+```
+es6开始以后变量的声明可以是块级作用域,就会有时候不小心在声明变量之前使用了该变量,就会造成程序报错,这个时候可以使用typeof这个函数做判断,如果不存在就在声明一下,因为typeof在判断不存在的变量的时候会返回undefined.
+```
