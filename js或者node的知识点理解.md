@@ -12,7 +12,7 @@ process.nextTik()
 IO操作的异步一般都是我们调用后台接口或者读取文件流.一般会使用promise来把异步变为同步执行,
 对异步的结果进一步操作.
 ```
-## 附录:
+### 附录:
 ```
 (在网上找的这几个定时器的区别,process.nextTick()这个好像只有node有js没有) 
 都是在主线程结束后执行,但是执行的顺序有可能不同,setTimeout采用的是类似IO观察者，setImmediate
