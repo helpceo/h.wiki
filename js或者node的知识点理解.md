@@ -21,4 +21,11 @@ setImmediate()，消耗的资源小，也不会造成阻塞，但效率也是最
 import * as example from "./example.js"
 有一种特殊情况，即允许你将整个模块当作单一对象进行导入
 该模块的所有导出都会作为对象的属性访问
+
+1.用export default people导出时，就用 import people 导入（不带大括号）
+
+2.一个文件里，有且只能有一个export default,但可以有多个export(默认导入的不需要带大括号,其他的访问都需要带)。
+
+3.当用export name 时，就用import { name }导入（记得带上大括号）
+
 ```
