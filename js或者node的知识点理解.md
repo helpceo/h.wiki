@@ -63,8 +63,8 @@ super可以操作原型上的属性和方法(特别是重名的)
 Set对象可以用来数组去重,不允许有重复的值,不进行数据的强制类型的转换
 ```
 ## 8.webpack里的axios跨域问题
-```
-`    proxyTable: {
+```javascript
+   proxyTable: {
       '/part/api':{
         target: 'http://192.168.1.0:9000',
         changeOrigin: true, //是否跨域
@@ -73,11 +73,10 @@ Set对象可以用来数组去重,不允许有重复的值,不进行数据的强
         }
       }
     }
-`
 ```
 ## 9.自定义类中方法名
-```
-`
+
+```javascript
 let methodName = "sayName";
 class PersonClass {
   constructor(name) {
@@ -89,5 +88,4 @@ class PersonClass {
 }
 let me = new PersonClass("Nicholas");
 me.sayName();
-`
 ```
