@@ -75,3 +75,19 @@ Set对象可以用来数组去重,不允许有重复的值,不进行数据的强
     }
 `
 ```
+## 自定义类中方法名
+```
+`
+let methodName = "sayName";
+class PersonClass {
+  constructor(name) {
+    this.name = name;
+  }
+  [methodName]() {
+    console.log(this.name);
+  }
+}
+let me = new PersonClass("Nicholas");
+me.sayName();
+`
+```
