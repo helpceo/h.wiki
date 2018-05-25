@@ -65,7 +65,7 @@ Set对象可以用来数组去重,不允许有重复的值,不进行数据的强
 ## 8.webpack里的axios跨域问题
 ```javascript
 proxyTable: {
-  /part/api':{
+  '/part/api':{
      target: 'http://192.168.1.0:9000',
      changeOrigin: true, //是否跨域
      pathRewrite: {
