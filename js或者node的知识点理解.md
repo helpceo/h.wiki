@@ -89,3 +89,26 @@ class PersonClass {
 let me = new PersonClass("Nicholas");
 me.sayName();
 ```
+## 10.对象的合并
+```javascript
+对象的浅合并
+Object.assign({},{
+    a:1
+},{
+    a:2
+})
+对象深层次的合并解决方案
+Object.assign({},{
+    a:{
+        c:1,
+        s:2
+    }
+},{
+    a:Object.assign({},{
+        c:1,
+        s:2
+    },{
+        c:2
+    })
+})
+```
