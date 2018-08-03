@@ -112,3 +112,31 @@ Object.assign({},{
     })
 })
 ```
+## 11.类的继承原理
+```
+let obj = {}
+Object.create(obj)
+```
+## 12.类的继承(调用父类中的方法)
+```
+class Person {
+    constructor(name,age){
+        this.name = name,
+        this.age = age
+    }
+    say () {
+        console.log(this.name+'会说话')
+    }
+}
+class Student extends Person {
+    constructor(name){
+        super(name)
+        super.say()
+    }
+}
+let jiang = new Student('jianglu',20);
+jiang.say();
+//输出结果:
+//      jianglu会说话
+//      jianglu会说话
+```
