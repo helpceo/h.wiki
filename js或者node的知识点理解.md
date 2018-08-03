@@ -113,12 +113,12 @@ Object.assign({},{
 })
 ```
 ## 11.类的继承原理
-```
+```javascript
 let obj = {}
 Object.create(obj)
 ```
 ## 12.类的继承(调用父类中的方法)
-```
+```javascript
 class Person {
     constructor(name,age){
         this.name = name,
