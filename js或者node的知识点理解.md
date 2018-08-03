@@ -181,3 +181,8 @@ Object.setPrototypeOf()
 Object.values()
 //返回给定对象自身可枚举值的数组。
 ```
+## 14.NaN问题
+```javascript
+console.log(Object.is(NaN,NaN)) //true
+console.log(NaN == NaN) //false
+```
