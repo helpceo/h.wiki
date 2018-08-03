@@ -140,7 +140,7 @@ jiang.say();
 //      jianglu会说话
 //      jianglu会说话
 ```
-## Object构造函数的方法
+## 13.Object构造函数的方法
 ```javascript
 Object.assign()
 //通过复制一个或多个对象来创建一个新的对象。
