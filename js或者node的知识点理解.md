@@ -200,7 +200,7 @@ if(Array.prototype.equals)
             if (!this[i].equals(array[i]))
                 return false;    
             }      
-            else if (this[i] != array[i]) { 
+            else if (this[i] !== array[i]) { 
             return false;  
             }      
         }    
