@@ -188,8 +188,7 @@ console.log(NaN == NaN) //false
 ```
 ## 15.判断数组是否相等
 ```javascript
-if(Array.prototype.equals)
-        console.warn("Overriding existing Array.prototype.equals. Possible causes: New API defines the method, there's a framework conflict or you've got double inclusions in your code.");
+   if(Array.prototype.equals)
         Array.prototype.equals = function (array) {
         if (!array)
             return false;
