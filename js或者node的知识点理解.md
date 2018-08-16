@@ -208,3 +208,20 @@ if(Array.prototype.equals)
     }
     Object.defineProperty(Array.prototype, "equals", {enumerable: false});
 ```
+## 16.模仿类的私有方法
+```javascript
+    let aa = Symbol('hello');
+    class P {
+        //创建私有方法
+        [aa](){
+            console.log('私有方法');
+        }
+        //公共方法
+        add(){
+            this[aa]();
+        }
+    }  
+    let person = new P();
+    person.add();
+    person[aa]();
+```
