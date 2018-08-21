@@ -13,7 +13,7 @@ export default new Vuex.Store({
       count:1
   },
   getters: {
-    doneTodos: state => {
+    increment : state => {
       return state.count.filter(count => count++)
     }
   },
