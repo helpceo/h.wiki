@@ -84,6 +84,8 @@ computed: {
 ```
 ## Getter
 ```javascript
+描述:
+  getter和state其实都是一样的,只是geteer对数据进行了过滤
 getters: {
     doneTodos: (state,getters) => {
       return state.todos.filter(todo => todo.done)
