@@ -60,6 +60,7 @@ class Clock extends React.Component {
 
         };
     }
+    //创建阶段
     //设置默认的props
     getDefaultProps(){
 
@@ -84,6 +85,7 @@ class Clock extends React.Component {
     componentDidMount() {
 
     }
+    //运行阶段会多次执行
     //组件初始化时不调用，组件接受新的props时调用
     componentWillReceiveProps(nextProps){
 
