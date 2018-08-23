@@ -127,3 +127,24 @@ const doubled = numbers.map((number) => number * 2);
 ```javascript
 react统一使用{}
 ```
+## 组件事件
+```javascript
+// 通过React事件机制 onClick 绑定
+// JS原生方式绑定（通过 ref 获取元素）
+<input type="button" value="事件"
+  onClick={this.handle}
+  onMouseEnter={this.handleMouseEnter}
+/>
+<input ref={ input => this.txtInput = input } type="button" value="我是豆豆" />
+```
+### 事件绑定中的this
+```javascript
+// 通过 bind 绑定
+// 通过箭头函数绑定
+
+// 无参数
+// this.handleBtnClick.bind(this)
+
+// 有参数
+this.handleBtnClick.bind(this, 'abc')
+```
