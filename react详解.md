@@ -143,8 +143,12 @@ react统一使用{}
 // 通过箭头函数绑定
 
 // 无参数
-// this.handleBtnClick.bind(this)
-
+this.handleBtnClick.bind(this)
+// 也可以写在构造函数里
+constructor() {
+  super()
+  this.handleBtnClick = this.handleBtnClick.bind(this)
+}
 // 有参数
 this.handleBtnClick.bind(this, 'abc')
 ```
