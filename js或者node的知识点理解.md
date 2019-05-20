@@ -224,3 +224,49 @@ console.log(NaN == NaN) //false
     person.add();
     person[aa]();
 ```
+## 17.类的语法糖
+```javascript
+    /**
+ * 类的模拟
+ */
+function Person(name,age){
+  this.name = name;
+  this.age = age;
+  this.say = function(){
+    console.log(`我的名字是${name},年龄是${age}`);
+  }
+}
+let jiang = new Person('jiang lu', 20);
+jiang.say();
+
+function Ren1(name,age){
+  Person.call(this,name,age);
+}   
+let jiang1 = new Ren1('tong xue',30);
+jiang1.say();
+/**
+ * ES6 类的语法糖
+ */
+class Person1{
+  constructor(name,age){
+    this.name = name;
+    this.age = age;
+  }
+  say(){
+    console.log(`我的名字是${this.name},年龄是${this.age}`);
+  }
+}
+let tong = new Person1('jiang lu', 20);
+tong.say();
+// 继承
+class Ren extends Person1{
+  constructor(name,age){
+    super();
+    this.name = name;
+    this.age = age;
+  }
+}
+let tong1 = new Ren('tong xue', 18);
+tong1.say();
+
+```
